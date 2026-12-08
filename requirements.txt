@@ -1,0 +1,13 @@
+# Required versions of the libraries used in the routines
+# The routines have only been tested with these library versions
+
+
+matplotlib==3.10.1
+numpy==2.2.4
+scipy==1.14.1
+astropy==7.0.1
+ccdproc==2.4.2
+specutils==1.20.3
+specreduce==1.5.1
+
+
